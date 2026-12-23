@@ -1,0 +1,81 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f2f5f9;
+  color: #222;
+  line-height: 1.6;
+}
+header {
+  background-color: #0b4f8a;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+main {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+.avatar {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 15px;
+}
+h2 { color: #0b4f8a; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color: #0b4f8a;
+  color: white;
+}
+a {
+  color: #0b4f8a;
+  font-weight: bold;
+  text-decoration: none;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+button {
+  background-color: #0b4f8a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #555;
+}
+@media (max-width: 600px) {
+  header { padding: 20px 10px; }
+  h1 { font-size: 24px; }
+  .avatar {
+    width: 130px;
+    height: 130px;
+  }
+  section { padding: 15px; }
+  table { font-size: 14px; }
+}
